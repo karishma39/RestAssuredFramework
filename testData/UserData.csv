@@ -1,0 +1,3 @@
+id,username,password,firstName,lastName,email,phone,userStatus
+1,test123,abc@123,test12,Test23,abc@gmail.com,8978787,1
+2,test456,xyz@456,test34,Test45,xyz@gmail.com,7654321,0

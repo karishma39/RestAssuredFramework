@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <!-- Attach your Extent Report listener -->
+    <listeners>
+        <listener class-name="utils.TestListener"/>
+    </listeners>
+    <test verbose="2" preserve-order="true" name="/Users/karishmaoberoi/IdeaProjects/NewRestAssuredProject">
+    <classes>
+        <class name="api.test.UserTestClass">
+<!--            <methods><include name="testCreateUser"/><include name="testGetUser"/><include name="testUpdateUser"/><include name="testDeleteUser"/><include name="testCreateUser"/></methods>-->
+        </class>
+    </classes>
+</test>
+</suite>
